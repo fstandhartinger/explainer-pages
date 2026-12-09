@@ -293,7 +293,7 @@ function bearerAuthorized(req, token) {
   return !!m && crypto.timingSafeEqual(digest(m[1]), digest(token));
 }
 const contextAuthorized = (req) => bearerAuthorized(req, process.env.EXPLAINER_CONTEXT_TOKEN);
-const OWNER_ASSETS = /^(?:(?:timeline|points|words|metadata)\.json|stage\.html|audio\.mp3|[a-z0-9_-]+\.(?:png|jpg|svg|webp|woff2|css|js)|end-frames\/\d{3}\.(?:png|webp))$/;
+const OWNER_ASSETS = /^(?:(?:timeline|points|words|metadata)\.json|stage\.html|audio\.mp3|fonts\/InterVariable\.woff2|[a-z0-9_-]+\.(?:png|jpg|svg|webp|woff2|css|js)|end-frames\/\d{3}\.(?:png|webp))$/;
 
 function serveOwnerAsset(req, res, slug, rel) {
   res.setHeader('Cache-Control', 'no-store');
