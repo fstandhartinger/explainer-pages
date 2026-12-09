@@ -278,6 +278,10 @@ const digest = (v) => crypto.createHash('sha256').update(String(v)).digest();
 // Historical URLs stay withheld. Only the authenticated Desk can request
 // the native player's files using its separate, server-side credential.
 const WITHHELD_PAGE_DIGESTS = new Set([
+  '5aa090019e00ef02acb0429a0c9210f2adcdf423f3395910f3674f0f290e0b8d',
+  'fb72f2a0135612e4cc89c104d130bf0463e979280cb99d83e325d66767fcfa55',
+  'd7b55f1837f4917b4e7e1ad244e6e01cfa4823620ab73019cb959f895495b8c9',
+  '3f165dcebbcdaaa303aa637b023f3a0bbe155c5f3b456f2dc1302ecdf1361d6c',
   'bffcac21bb95c6dacffc6869086e8b6cc898b8c7172b9f25197d8d117dd9c937',
   '46a6df08cab0e9d96bfeb804f5a05dd4c9e9e23deba4e7cd7f8bf55352506070',
   '00129a4edf9f60b4985bf2bffdc32b199f9ec8c71ba830ae0a2cfb1aca3f531e',
